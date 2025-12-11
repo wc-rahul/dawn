@@ -1,0 +1,127 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Browse our latest products",
+            "heading_size": "h0"
+          }
+        },
+        "button": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop all",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "button"
+      ],
+      "disabled": true,
+      "settings": {
+        "image_overlay_opacity": 40,
+        "image_height": "large",
+        "image_behavior": "none",
+        "desktop_content_position": "bottom-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "collection": "all",
+        "products_to_show": 8,
+        "title": "Featured products",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
+    },
+    "hero_slider_x7RVri": {
+      "type": "hero-slider",
+      "name": "Hero Slider",
+      "settings": {
+        "brand-01": "shopify://shop_images/brand-01.png",
+        "brand-02": "shopify://shop_images/brand-02.png",
+        "tag-line-pare": "You deserve nothing but the best",
+        "tag-line-head": "American Made Brushes & Accessories",
+        "slider-btn": "Shop Now",
+        "button-url": "shopify://collections/all"
+      }
+    },
+    "featured_DWFQqR": {
+      "type": "featured",
+      "name": "Featured Section",
+      "settings": {
+        "featured-top-content-head": "Our Featured Collection",
+        "featured-top-content-desc": "Our products and suppliers are hand picked for their consistency and dedication to quality products and serving our clients.Let someone else do cheap - we do excellent.",
+        "featured-left-img": "shopify://shop_images/featured-left-image.jpg",
+        "featured-left-pare": "Universal Brush Premium Collection",
+        "featured-left-button-text": "Shop Now",
+        "featured-left-button-url": "shopify://collections/all",
+        "featured-card-img-01": "shopify://shop_images/featured-card-image-01.png",
+        "featured-card-text-01": "Auto Detailing Products",
+        "featured-card-button-01": "Shop Now",
+        "featured-card-button-url-01": "shopify://collections/all",
+        "featured-card-img-02": "shopify://shop_images/featured-card-image-02.png",
+        "featured-card-text-02": "Hog Hair Foaming Brushes",
+        "featured-card-button-02": "Shop Now",
+        "featured-card-button-url-02": "shopify://collections/all",
+        "featured-card-img-03": "shopify://shop_images/featured-card-image-03.png",
+        "featured-card-text-03": "Auto Exterior Cleaning Products",
+        "featured-card-button-03": "Shop Now",
+        "featured-card-button-url-03": "shopify://collections/all",
+        "featured-card-img-04": "shopify://shop_images/featured-card-image-04.png",
+        "featured-card-button-04": "Shop Now",
+        "featured-card-button-url-04": "shopify://collections/all"
+      }
+    }
+  },
+  "order": [
+    "image_banner",
+    "featured_collection",
+    "hero_slider_x7RVri",
+    "featured_DWFQqR"
+  ]
+}

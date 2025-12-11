@@ -1,0 +1,210 @@
+<section id="featured">
+    <div class="featured-top-content">
+        <h5>{{ section.settings.featured-top-content-head }}</h5>
+        <p>{{ section.settings.featured-top-content-desc }}</p>
+    </div>
+    <div class="row">
+        <div class="col-lg-6">
+            <div class="featured-left">
+                <div class="featured-left-image">
+                    <img src="{{ section.settings.featured-left-img| image_url }}" class="img-fluid" alt="featured-left-image"/>
+                </div>
+                <div class="featured-left-content">
+                    <p>{{ section.settings.featured-left-pare }}</p>
+                    {% if section.settings.featured-left-button-url %}
+                        <a href="{{ section.settings.featured-left-button-url }}" class="common-btn back-white">
+                            {{ section.settings.featured-left-button-text }}
+                        </a>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="featured-flex">
+                <div class="featured-card">
+                    <div class="featured-card-wrapper">
+                    <img src="{{ section.settings.featured-card-img-01 | image_url }}" class="img-fluid" alt="featured-card-image"/>
+                    <h6>{{ section.settings.featured-card-text-01 }}</h6>
+                    <div class="featured-btn">
+                        {% if section.settings.featured-card-button-url-01 %}
+                            <a href="{{ section.settings.featured-card-button-url-01 }}" class="common-btn">
+                                {{ section.settings.featured-card-button-01 }}
+                            </a>
+                        {% endif %}
+                    </div>
+                    </div>
+                </div>
+                <div class="featured-card">
+                    <div class="featured-card-wrapper">
+                    <img src="{{ section.settings.featured-card-img-02 | image_url }}" class="img-fluid" alt="featured-card-image"/>
+                    <h6>{{ section.settings.featured-card-text-02 }}</h6>
+                    <div class="featured-btn">
+                        {% if section.settings.featured-card-button-url-02 %}
+                            <a href="{{ section.settings.featured-card-button-url-02 }}" class="common-btn">
+                                {{ section.settings.featured-card-button-02 }}
+                            </a>
+                        {% endif %}
+                    </div>
+                        </div>
+                </div>
+            </div>
+            <div class="featured-flex">
+                <div class="featured-card">
+                    <div class="featured-card-wrapper">
+                    <img src="{{ section.settings.featured-card-img-03 | image_url }}" class="img-fluid" alt="featured-card-image"/>
+                    <h6>{{ section.settings.featured-card-text-03 }}</h6>
+                    <div class="featured-btn">
+                        {% if section.settings.featured-card-button-url-03 %}
+                            <a href="{{ section.settings.featured-card-button-url-03 }}" class="common-btn">
+                                {{ section.settings.featured-card-button-03 }}
+                            </a>
+                        {% endif %}
+                    </div>
+                        </div>
+                </div>
+                <div class="featured-card">
+                    <div class="featured-card-wrapper">
+                    <img src="{{ section.settings.featured-card-img-04 | image_url }}" class="img-fluid" alt="featured-card-image"/>
+                    <div class="featured-btn">
+                        {% if section.settings.featured-card-button-url-04 %}
+                            <a href="{{ section.settings.featured-card-button-url-04 }}" class="common-btn">
+                                {{ section.settings.featured-card-button-04 }}
+                            </a>
+                        {% endif %}
+                    </div>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% schema %}
+{
+  "name": "Featured Section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "featured-top-content-head",
+      "label": "Heading",
+      "default": "Our Featured Collection"
+    },
+    {
+      "type": "text",
+      "id": "featured-top-content-desc",
+      "label": "Description",
+      "default": "Text Here"
+    },
+    {
+      "type": "image_picker",
+      "id": "featured-left-img",
+      "label": "Featured-left-img"
+    },
+    {
+      "type": "text",
+      "id": "featured-left-pare",
+      "label": "Featured Left Pare",
+      "default": "Text Here"
+    },
+    {
+      "type": "text",
+      "id": "featured-left-button-text",
+      "label": "Featured Left Button Text",
+      "default": "Shop Now"
+    },
+    {
+      "type": "url",
+      "id": "featured-left-button-url",
+      "label": "Featured Left Button URL"
+    },
+    {
+      "type": "image_picker",
+      "id": "featured-card-img-01",
+      "label": "Featured Card img 01"
+    },
+    {
+      "type": "text",
+      "id": "featured-card-text-01",
+      "label": "Featured Card Text 01",
+      "default": "Text Here"
+    },
+    {
+      "type": "text",
+      "id": "featured-card-button-01",
+      "label": "Featured Card Button 01",
+      "default": "Shop Now"
+    },
+    {
+      "type": "url",
+      "id": "featured-card-button-url-01",
+      "label": "Featured Card Button URL 01"
+    },
+    {
+      "type": "image_picker",
+      "id": "featured-card-img-02",
+      "label": "Featured Card img 02"
+    },
+    {
+      "type": "text",
+      "id": "featured-card-text-02",
+      "label": "Featured Card Text 02",
+      "default": "Text Here"
+    },
+    {
+      "type": "text",
+      "id": "featured-card-button-02",
+      "label": "Featured Card Button 02",
+      "default": "Shop Now"
+    },
+    {
+      "type": "url",
+      "id": "featured-card-button-url-02",
+      "label": "Featured Card Button URL 02"
+    },
+    {
+      "type": "image_picker",
+      "id": "featured-card-img-03",
+      "label": "Featured Card img 03"
+    },
+    {
+      "type": "text",
+      "id": "featured-card-text-03",
+      "label": "Featured Card Text 03",
+      "default": "Text Here"
+    },
+    {
+      "type": "text",
+      "id": "featured-card-button-03",
+      "label": "Featured Card Button 03",
+      "default": "Shop Now"
+    },
+    {
+      "type": "url",
+      "id": "featured-card-button-url-03",
+      "label": "Featured Card Button URL 03"
+    },
+    {
+      "type": "image_picker",
+      "id": "featured-card-img-04",
+      "label": "Featured Card img 04"
+    },
+    {
+      "type": "text",
+      "id": "featured-card-button-04",
+      "label": "Featured Card Button 04",
+      "default": "Shop Now"
+    },
+    {
+      "type": "url",
+      "id": "featured-card-button-url-04",
+      "label": "Featured Card Button URL 04"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Featured Section"
+    }
+  ]
+}
+{% endschema %}

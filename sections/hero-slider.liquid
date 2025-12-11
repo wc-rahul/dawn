@@ -1,0 +1,70 @@
+<section id="slider">
+    <div class="slider-left-content">
+        <div class="brand-logo">
+            {% if section.settings.brand-01 %}
+                <img src="{{ section.settings.brand-01 | image_url }}" class="img-fluid" alt="brand-image"/>
+            {% endif %}
+            {% if section.settings.brand-02 %}
+                <img src="{{ section.settings.brand-02 | image_url }}" class="img-fluid" alt="brand-image"/>
+            {% endif %}
+        </div>
+
+        <div class="tag-line">
+            <p>{{ section.settings.tag-line-pare }}</p>
+            <h1>{{ section.settings.tag-line-head }}</h1>
+
+            {% if section.settings.button-url %}
+                <a href="{{ section.settings.button-url }}" class="common-btn border-button">
+                    {{ section.settings.slider-btn }}
+                </a>
+            {% endif %}
+        </div>
+    </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero Slider",
+  "class": "section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "brand-01",
+      "label": "Brand Image 1"
+    },
+    {
+      "type": "image_picker",
+      "id": "brand-02",
+      "label": "Brand Image 2"
+    },
+    {
+      "type": "text",
+      "id": "tag-line-pare",
+      "label": "Top Tag Line",
+      "default": "You deserve nothing but the best"
+    },
+    {
+      "type": "text",
+      "id": "tag-line-head",
+      "label": "Main Heading",
+      "default": "American Made Brushes & Accessories"
+    },
+    {
+      "type": "text",
+      "id": "slider-btn",
+      "label": "Button Text",
+      "default": "Shop Now"
+    },
+    {
+      "type": "url",
+      "id": "button-url",
+      "label": "Button URL"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero Slider"
+    }
+  ]
+}
+{% endschema %}
